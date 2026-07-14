@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fortress Royale</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<body>
+<div id="game-wrap">
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="bar-row">
+      <span class="bar-label">HP</span>
+      <div class="bar-track"><div id="hp-fill" class="bar-fill" style="width:100%"></div></div>
+    </div>
+    <div id="top-stats">
+      <span class="pill wood">🪵 <b id="stat-wood">50</b></span>
+      <span class="pill bots">🎯 <b id="stat-bots">6</b> left</span>
+      <span class="pill storm">🌀 <b id="stat-storm">Safe</b></span>
+      <span style="font-weight:700;">💀 <b id="stat-kills">0</b></span>
+    </div>
+  </div>
+
+  <div id="build-bar">
+    <div class="bhint"><b>E</b> Build Wall (10🪵)</div>
+    <div class="bhint"><b>Q</b> Quick Fort (40🪵)</div>
+  </div>
+
+  <div id="weapon-bar">
+    <div class="wslot active" id="wslot-0"><div class="icon">🔫</div>1</div>
+    <div class="wslot" id="wslot-1"><div class="icon">❔</div>2</div>
+    <div class="wslot" id="wslot-2"><div class="icon">❔</div>3</div>
+  </div>
+
+  <div id="joystick-zone"><div id="joystick-base"></div><div id="joystick-nub"></div></div>
+  <div id="aim-zone"><div id="aim-base"></div><div id="aim-nub"></div></div>
+  <div id="mobile-actions">
+    <div class="mbtn" id="m-build">WALL</div>
+    <div class="mbtn" id="m-fort">FORT</div>
+  </div>
+
+  <div id="start-overlay" class="overlay">
+    <div class="panel">
+      <h1>🏰 Fortress Royale</h1>
+      <p>Six rivals. One arena. A storm that never stops closing in. Chop wood, throw up walls for cover, loot better guns, and be the last one standing.</p>
+      <ul>
+        <li><b>WASD</b> — move</li>
+        <li><b>Mouse</b> — aim, <b>hold click</b> to shoot</li>
+        <li><b>E</b> — build a wall facing your cursor (10 wood)</li>
+        <li><b>Q</b> — instant 4-wall fort around you (40 wood)</li>
+        <li><b>1 / 2 / 3</b> — switch weapons</li>
+        <li>Walk up to <b>trees</b> to chop wood automatically</li>
+      </ul>
+      <button class="btn" id="start-btn">Drop In</button>
+    </div>
+  </div>
+
+  <div id="gameover-overlay" class="overlay hidden">
+    <div class="panel">
+      <h1 id="go-title">Eliminated</h1>
+      <div id="stats-list"></div>
+      <button class="btn pink" id="restart-btn">Drop In Again</button>
+    </div>
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
